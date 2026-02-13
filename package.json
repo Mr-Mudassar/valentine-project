@@ -1,7 +1,7 @@
 {
   "name": "valentine-love-website",
   "version": "1.0.0",
-  "description": "A beautiful Valentine's Day love website for Rana and Saba",
+  "description": "A beautiful Valentine's Day love website for loved one",
   "main": "src/index.js",
   "scripts": {
     "dev": "vite",

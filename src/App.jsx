@@ -5,29 +5,15 @@ import { loadSlim } from "@tsparticles/slim";
 import audioFile from "./assests/WhatsApp Audio 2026-02-13 at 2.48.53 AM.mpeg";
 
 // React Icons imports
-import {
-  FaHeart,
-  FaPause,
-  FaPlay,
-} from "react-icons/fa";
+import { FaHeart, FaPause, FaPlay } from "react-icons/fa";
 
-import {
-  BsSuitHeartFill,
-} from "react-icons/bs";
+import { BsSuitHeartFill } from "react-icons/bs";
 
-import {
-  GiRose,
-  GiPeaceDove,
-} from "react-icons/gi";
+import { GiRose, GiPeaceDove } from "react-icons/gi";
 
-import {
-  IoMusicalNotes,
-  IoSparkles,
-} from "react-icons/io5";
+import { IoMusicalNotes, IoSparkles } from "react-icons/io5";
 
-import {
-  LuMusic2,
-} from "react-icons/lu";
+import { LuMusic2 } from "react-icons/lu";
 
 // ========== FALLING HEARTS BACKGROUND ==========
 const FallingHeartsBackground = () => {
@@ -168,7 +154,8 @@ const AudioPlayer = () => {
     if (audioRef.current) {
       // Start muted for mobile compatibility
       audioRef.current.muted = true;
-      audioRef.current.play()
+      audioRef.current
+        .play()
         .then(() => {
           // Try to unmute after successful play
           setTimeout(() => {
@@ -192,12 +179,14 @@ const AudioPlayer = () => {
       }
     };
 
-    document.addEventListener('click', unmuteOnInteraction, { once: true });
-    document.addEventListener('touchstart', unmuteOnInteraction, { once: true });
+    document.addEventListener("click", unmuteOnInteraction, { once: true });
+    document.addEventListener("touchstart", unmuteOnInteraction, {
+      once: true,
+    });
 
     return () => {
-      document.removeEventListener('click', unmuteOnInteraction);
-      document.removeEventListener('touchstart', unmuteOnInteraction);
+      document.removeEventListener("click", unmuteOnInteraction);
+      document.removeEventListener("touchstart", unmuteOnInteraction);
     };
   }, []);
 
@@ -331,7 +320,9 @@ const ValentineCard = ({ onYesClick }) => {
                   <BsSuitHeartFill className="text-rose-300" size={120} />
                 </motion.div>
                 <div className="absolute bottom-6 left-0 right-0 text-center">
-                  <p className="font-script text-white text-xl drop-shadow-lg">Our Love</p>
+                  <p className="font-script text-white text-xl drop-shadow-lg">
+                    Our Love
+                  </p>
                 </div>
               </div>
             </motion.div>
@@ -499,34 +490,41 @@ const CelebrationModal = ({ isOpen, onClose }) => {
               >
                 <IoSparkles className="text-yellow-300" size={80} />
               </motion.div>
-              
+
               <h2 className="text-5xl md:text-6xl font-display text-white mb-6">
                 Forever Together! 💕
               </h2>
-              
+
               <div className="w-32 h-1 bg-gradient-to-r from-transparent via-rose-400 to-transparent mx-auto mb-8" />
-              
+
               <div className="space-y-6 text-rose-100 text-lg leading-relaxed">
-                <p className="text-2xl font-script text-rose-300">My Dearest Saba,</p>
-                
-                <p>
-                  You've made me the happiest person alive! Every moment with you is a treasure,
-                  and I can't wait to create countless more beautiful memories together.
+                <p className="text-2xl font-script text-rose-300">
+                  My Dearest Bestie,
                 </p>
-                
+
                 <p>
-                  You are my sunshine on cloudy days, my strength when I'm weak, and my joy in
-                  every moment. Thank you for being you, and thank you for choosing me.
+                  You've made me the happiest person alive! Every moment with
+                  you is a treasure, and I can't wait to create countless more
+                  beautiful memories together.
                 </p>
-                
+
                 <p>
-                  I promise to love you unconditionally, support you endlessly, and cherish you
-                  always. You are my forever Valentine, today and every day.
+                  You are my sunshine on cloudy days, my strength when I'm weak,
+                  and my joy in every moment. Thank you for being you, and thank
+                  you for choosing me.
                 </p>
-                
+
+                <p>
+                  I promise to love you unconditionally, support you endlessly,
+                  and cherish you always. You are my forever Valentine, today
+                  and every day.
+                </p>
+
                 <div className="pt-6">
                   <p className="text-rose-300 text-xl">With all my love,</p>
-                  <p className="text-3xl font-script text-white mt-2">Rana Abdul Hanan ❤️</p>
+                  <p className="text-3xl font-script text-white mt-2">
+                    Your Lover ❤️
+                  </p>
                 </div>
               </div>
 
