@@ -1,0 +1,38 @@
+{
+  "name": "valentine-love-website",
+  "version": "1.0.0",
+  "description": "A beautiful Valentine's Day love website for Rana and Saba",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "serve": "serve dist"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "framer-motion": "^10.16.4",
+    "@tsparticles/react": "^3.0.0",
+    "@tsparticles/slim": "^3.0.3",
+    "react-icons": "^4.11.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.37",
+    "@types/react-dom": "^18.2.15",
+    "@vitejs/plugin-react": "^4.1.0",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.31",
+    "tailwindcss": "^3.3.5",
+    "vite": "^4.5.0",
+    "serve": "^14.2.1"
+  },
+  "keywords": [
+    "valentine",
+    "love",
+    "react",
+    "website"
+  ],
+  "author": "Rana Abdul Hanan",
+  "license": "MIT"
+}
