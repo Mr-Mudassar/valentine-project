@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import Particles, { initParticlesEngine } from "@tsparticles/react";
 import { loadSlim } from "@tsparticles/slim";
 import Images from "./helper/ImagesConstant";
+import audioFile from "./assests/WhatsApp Audio 2026-02-13 at 2.48.53 AM.mpeg";
 
 // React Icons imports
 import {
@@ -693,7 +694,7 @@ const AudioPlayer = () => {
       {/* Audio */}
       <audio
         ref={audioRef}
-        src="../public/gallery/WhatsApp Audio 2026-02-13 at 2.48.53 AM.mpeg"
+        src={audioFile}
         loop
         autoPlay
       />
